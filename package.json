@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/Robelo06-School/LabNodejs#readme",
   "dependencies": {
+    "express": "^5.3.0",
     "ms": "^2.1.3"
   }
 }
