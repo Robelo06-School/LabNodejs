@@ -21,6 +21,7 @@
   "dependencies": {
     "@google/genai": "^3.8.0",
     "express": "^5.3.0",
+    "isomorphic-fetch": "^3.0.0",
     "ms": "^2.1.3"
   }
 }
